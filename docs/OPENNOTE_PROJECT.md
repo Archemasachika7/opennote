@@ -6,7 +6,7 @@
 
 | | |
 |---|---|
-| Live web app | https://opennote-neon-nine.vercel.app |
+| Live web app | https://opennote.antideploy.app |
 | Repository | https://github.com/Archemasachika7/opennote (folder on disk: `Projects/strata`, an old name) |
 | Latest release | **v0.2.4** (2026-11-11): Android APK + Windows installer on GitHub Releases |
 | Built | 2026-11-09 → 2026-11-12: 124 commits, 18 merged pull requests, 5 releases |

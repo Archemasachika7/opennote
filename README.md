@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://opennote-neon-nine.vercel.app"><img src="docs/media/hero.jpg" alt="OpenNote: a live AI-artifact page running inside a handwritten notebook" width="860"></a>
+<a href="https://opennote.antideploy.app"><img src="docs/media/hero.jpg" alt="OpenNote: a live AI-artifact page running inside a handwritten notebook" width="860"></a>
 
 # OpenNote
 
@@ -9,7 +9,7 @@
 A free, pen-first notebook for lectures and problem sets.<br>
 Write with your stylus, record the class, and paste an AI-made visualiser **between your pages, where it runs.**
 
-[![Try it in your browser](https://img.shields.io/badge/Try_it-in_your_browser-e3af35?style=for-the-badge&labelColor=09090b)](https://opennote-neon-nine.vercel.app)
+[![Try it in your browser](https://img.shields.io/badge/Try_it-in_your_browser-e3af35?style=for-the-badge&labelColor=09090b)](https://opennote.antideploy.app)
 [![Download for Android](https://img.shields.io/badge/Download-Android_APK-e3af35?style=for-the-badge&logo=android&logoColor=white&labelColor=09090b)](https://github.com/Archemasachika7/opennote/releases/latest/download/OpenNote-android.apk)
 [![Download for Windows](https://img.shields.io/badge/Download-Windows_EXE-e3af35?style=for-the-badge&logo=windows&logoColor=white&labelColor=09090b)](https://github.com/Archemasachika7/opennote/releases/latest/download/OpenNote-windows-setup.exe)
 
@@ -113,7 +113,7 @@ The same notebook on the web, Android and Windows. Everything lives on your devi
 
 | Platform | Get it | Notes |
 |---|---|---|
-| 🌐 **Web** | **[opennote-neon-nine.vercel.app](https://opennote-neon-nine.vercel.app)** | Works in Chrome or Edge. Install it as an app from the address bar. |
+| 🌐 **Web** | **[opennote.antideploy.app](https://opennote.antideploy.app)** | Works in Chrome or Edge. Install it as an app from the address bar. |
 | 🤖 **Android** | **[OpenNote-android.apk](https://github.com/Archemasachika7/opennote/releases/latest/download/OpenNote-android.apk)** | Phones and tablets, with stylus pressure and palm rejection. |
 | 🪟 **Windows** | **[OpenNote-windows-setup.exe](https://github.com/Archemasachika7/opennote/releases/latest/download/OpenNote-windows-setup.exe)** | Windows 10 and 11, laptops and pen tablets. |
 
